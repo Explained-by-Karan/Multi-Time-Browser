@@ -2,6 +2,12 @@
 
 A Windows desktop application built with **Electron**, **React**, **TypeScript**, and **Tailwind CSS** that lets you open and manage multiple independent embedded browser views of a single URL in a responsive grid layout.
 
+## Follow & Subscribe
+Enjoying **HighRes**? Subscribe to **KarranExplains** on YouTube for more tech fixes, AI workflows, and PC guides:
+
+[![Subscribe on YouTube](https://img.shields.io/badge/Subscribe_on_YouTube-KarranExplains-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@KarranExplains)
+
+
 ## Features
 
 - **Screen 1 — Mode Selection (Home)**
