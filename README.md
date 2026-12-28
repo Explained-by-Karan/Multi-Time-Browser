@@ -1,4 +1,4 @@
-# Multi Watch
+# Multi WatchTime Browser
 
 A Windows desktop application built with **Electron**, **React**, **TypeScript**, and **Tailwind CSS** that lets you open and manage multiple independent embedded browser views of a single URL in a responsive grid layout.
 
